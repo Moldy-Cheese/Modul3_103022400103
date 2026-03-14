@@ -96,6 +96,7 @@
             // cbAkhir
             // 
             cbAkhir.FormattingEnabled = true;
+            cbAkhir.Items.AddRange(new object[] { "Celcius", "Fahrenheit", "Kelvin", "Reamur" });
             cbAkhir.Location = new Point(10, 83);
             cbAkhir.Name = "cbAkhir";
             cbAkhir.Size = new Size(74, 23);
@@ -118,6 +119,7 @@
             btn.TabIndex = 8;
             btn.Text = "Convert";
             btn.UseVisualStyleBackColor = true;
+            btn.Click += btn_Click;
             // 
             // Form1
             // 
